@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-06-18T18:01:16.513141",
+  "experiment_name": "baseline",
+  "total_questions": 35,
+  "metrics": {
+    "faithfulness": {
+      "metric_name": "Faithfulness",
+      "score": 0.9,
+      "target": 0.9,
+      "floor": 0.7,
+      "passed": false,
+      "safe": true
+    },
+    "answer_relevancy": {
+      "metric_name": "Answer Relevancy",
+      "score": 0.933,
+      "target": 0.8,
+      "floor": 0.6,
+      "passed": true,
+      "safe": true
+    },
+    "context_precision": {
+      "metric_name": "Context Precision",
+      "score": 0.877,
+      "target": 0.7,
+      "floor": 0.5,
+      "passed": true,
+      "safe": true
+    },
+    "context_recall": {
+      "metric_name": "Context Recall",
+      "score": 0.929,
+      "target": 0.8,
+      "floor": 0.7,
+      "passed": true,
+      "safe": true
+    }
+  },
+  "summary": {
+    "all_passed": false,
+    "all_safe": true,
+    "overall_quality": 0.9097500000000001
+  }
+}
